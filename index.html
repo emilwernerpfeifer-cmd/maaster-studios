@@ -104,6 +104,24 @@ footer{border-top:1px solid var(--line);padding:25px 0 32px;display:flex;align-i
 .contact-actions{display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:850px){.showcase-hero-inner{grid-template-columns:1fr;padding-top:48px}.showcase-visual{height:310px}.intro-strip,.strengths-section{grid-template-columns:1fr;gap:25px}.contribution-grid{grid-template-columns:1fr 1fr}.contribution-card:last-child{grid-column:span 2}.creation-grid{grid-template-columns:1fr 1fr}.creation-feature{grid-column:span 2}.contact-section{align-items:flex-start;flex-direction:column}}
 @media(max-width:600px){.showcase-hero-inner{min-height:0;padding-top:44px;padding-bottom:42px;gap:28px}.showcase-copy h1{font-size:72px}.showcase-visual{height:245px}.showcase-monogram{font-size:170px}.intro-strip{padding:52px 0}.contribution-section{padding:55px 0}.contribution-grid{grid-template-columns:1fr}.contribution-card:last-child{grid-column:auto}.contribution-card{min-height:285px}.strengths-section{padding:48px 0}.creations-section{padding:50px 0}.creation-grid{grid-template-columns:1fr}.creation-feature{grid-column:auto}.creation-grid img,.creation-grid .creation-feature img{height:230px}.creation-foot{gap:12px;flex-direction:column}.contact-section{padding:52px 0}.contact-actions .btn{width:100%;justify-content:center}}
+
+/* CC2 3D asset showcase */
+.cc2-model-section{margin-top:58px;padding-top:34px;border-top:1px solid var(--line)}
+.cc2-model-heading{max-width:680px;margin-bottom:22px}
+.cc2-model-heading h3{font:900 clamp(34px,5vw,58px)/.95 "Barlow Condensed";text-transform:uppercase;margin:10px 0}
+.cc2-model-heading p{color:var(--muted);font-size:13px;line-height:1.75}
+.cc2-model-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cc2-model-card{min-width:0;border:1px solid var(--line);background:linear-gradient(145deg,#141b24,#0b0f14);overflow:hidden}
+.cc2-model-card>img{display:block;width:100%;height:220px;object-fit:contain;background:radial-gradient(ellipse at 50% 55%,#ff713820,transparent 65%),#0b0f14;padding:10px}
+.cc2-model-view{height:250px;position:relative;background:radial-gradient(ellipse at 50% 55%,#ff71382b,transparent 65%),#0b0f14}
+.cc2-model-view model-viewer{width:100%;height:100%;--poster-color:transparent;background:transparent}
+.model-chip{position:absolute;left:12px;top:12px;padding:6px 8px;background:#ff7138;color:#160c07;font:9px "DM Mono";letter-spacing:.1em}
+.cc2-model-info{padding:14px 15px;border-top:1px solid #ffffff12}
+.cc2-model-info span{display:block;color:var(--orange);font:9px "DM Mono";letter-spacing:.1em}
+.cc2-model-info b{display:block;font:800 24px/.95 "Barlow Condensed";margin:8px 0}
+.cc2-model-info small{color:var(--muted);font-size:10px;line-height:1.6}
+@media(max-width:850px){.cc2-model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cc2-model-grid{grid-template-columns:1fr}.cc2-model-view{height:270px}.cc2-model-card>img{height:230px}}
 </style></head><body><div class="grain"></div>
 <header><div class="wrap nav"><a class="brand" href="#home"><span class="mark">M</span><span>MAASTER</span></a><nav class="navlinks" id="navlinks"><a href="#home">Startseite</a><a href="#projects">Projekte</a><a href="#profile">Über mich</a><a href="#creations">3D & Creations</a><a href="#contact">Kontakt</a><a href="#account">Account</a></nav><div class="navright"><span class="status"><i></i>IN DEVELOPMENT</span><button class="menu" id="menu" aria-label="Menü öffnen">☰</button></div></div></header>
 <main>
@@ -125,6 +143,18 @@ footer{border-top:1px solid var(--line);padding:25px 0 32px;display:flex;align-i
 <figure class="creation-feature"><img src="assets/dead-horizon/dh-supply-crate.png" alt="3D-Render eines Versorgungskastens aus Dead Horizon"><figcaption><span>3D MODEL / DEAD HORIZON</span><b>SUPPLY CRATE — STUDIO RENDER</b><small>Ein eigener modellierter Loot-Container aus dem Survival-Projekt.</small></figcaption></figure>
 <figure><img src="https://raw.githubusercontent.com/emilwernerpfeifer-cmd/DeadHorizon/main/assets/vorschau/supply_crate_studio_nah.png" alt="Detailansicht des Supply-Crate-Modells"><figcaption><span>DETAIL VIEW</span><b>FORM & SURFACE</b><small>Detailansicht des Modells.</small></figcaption></figure>
 <figure><img src="https://raw.githubusercontent.com/emilwernerpfeifer-cmd/DeadHorizon/main/assets/vorschau/supply_crate_studio.png" alt="Supply Crate in einer Studio-Ansicht"><figcaption><span>MODEL PRESENTATION</span><b>STUDIO VIEW</b><small>Weitere Ansicht desselben Modells.</small></figcaption></figure>
+
+<div class="cc2-model-section">
+  <div class="cc2-model-heading"><span class="micro">COUNTER CUBE 2 / WEAPON WORK</span><h3>WEAPONS & 3D MODELS.</h3><p>Modelle und Waffenansichten aus CC2 – darunter echte 3D-Dateien, die sich direkt im Browser drehen und aus verschiedenen Winkeln betrachten lassen.</p></div>
+  <div class="cc2-model-grid">
+    <article class="cc2-model-card featured"><div class="cc2-model-view"><model-viewer src="assets/cc2/model-karambit.glb" alt="3D-Modell eines Karambit-Messers aus Counter Cube 2" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" exposure="1.05" interaction-prompt="none"></model-viewer><span class="model-chip">INTERACTIVE 3D</span></div><div class="cc2-model-info"><span>CC2 / KNIFE MODEL</span><b>KARAMBIT</b><small>Originale 3D-Modell-Datei · drehen und frei ansehen</small></div></article>
+    <article class="cc2-model-card featured"><div class="cc2-model-view"><model-viewer src="assets/cc2/model-akm-admin.glb" alt="3D-Modell der AKM Admin-Waffe aus Counter Cube 2" camera-controls auto-rotate rotation-per-second="12deg" shadow-intensity="1" exposure="1.05" interaction-prompt="none"></model-viewer><span class="model-chip">INTERACTIVE 3D</span></div><div class="cc2-model-info"><span>CC2 / WEAPON MODEL</span><b>AKM — ADMIN EDITION</b><small>Originale 3D-Modell-Datei · interaktive Ansicht</small></div></article>
+    <article class="cc2-model-card"><img src="assets/cc2/weapon-akm.png" alt="AKM Waffenansicht aus Counter Cube 2"><div class="cc2-model-info"><span>CC2 / WEAPON PREVIEW</span><b>AKM</b><small>Waffenansicht aus dem Projekt</small></div></article>
+    <article class="cc2-model-card"><img src="assets/cc2/weapon-m4a1.png" alt="M4A1 Waffenansicht aus Counter Cube 2"><div class="cc2-model-info"><span>CC2 / WEAPON PREVIEW</span><b>M4A1</b><small>Waffenansicht aus dem Projekt</small></div></article>
+    <article class="cc2-model-card"><img src="assets/cc2/knife-karambit.png" alt="Karambit-Ansicht aus Counter Cube 2"><div class="cc2-model-info"><span>CC2 / KNIFE PREVIEW</span><b>KARAMBIT</b><small>Ansicht aus der Waffen-/Skin-Arbeit</small></div></article>
+    <article class="cc2-model-card"><img src="assets/cc2/knife-butterfly.png" alt="Butterfly-Messer-Ansicht aus Counter Cube 2"><div class="cc2-model-info"><span>CC2 / KNIFE PREVIEW</span><b>BUTTERFLY</b><small>Ansicht aus der Messer-Überarbeitung</small></div></article>
+  </div>
+</div>
 </div><div class="creation-foot"><span class="micro">MORE WORK IN PROGRESS</span><span class="micro">MODELS · VISUALS · EXPERIMENTS</span></div></div>
 <div class="wrap section" id="projects"><div class="section-head"><div><div class="eyebrow">05 / PROJECT ARCHIVE</div><h2>PROJECTS<br>& WORLDS.</h2></div><p>Jedes Projekt hat seinen eigenen Ursprung. Öffne eine Projektseite, um mehr über die Idee, die Hintergründe und die Entwicklung zu erfahren.</p></div>
 <div class="project-grid">
@@ -145,4 +175,4 @@ footer{border-top:1px solid var(--line);padding:25px 0 32px;display:flex;align-i
 const pages={home:"page-home","counter-cube-2":"page-cc2","dead-horizon":"page-dh","save-the-world":"page-stw",account:"page-account",dashboard:"page-dashboard"};const nav=document.getElementById("navlinks");
 function route(){const key=location.hash.slice(1)||"home";if(["projects","studio","profile","creations","contact"].includes(key)){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.getElementById("page-home").classList.add("active");requestAnimationFrame(()=>document.getElementById(key)?.scrollIntoView({behavior:"smooth",block:"start"}));nav.classList.remove("open");return}const target=pages[key]||"page-home";document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===target));window.scrollTo({top:0,behavior:"instant"});nav.classList.remove("open")}
 window.addEventListener("hashchange",route);document.getElementById("menu").addEventListener("click",()=>nav.classList.toggle("open"));nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));route();
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="portal.js"></script></body></html>
+</script><script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="portal.js"></script></body></html>
