@@ -16,7 +16,7 @@ Die Website läuft als statische GitHub-Pages-Seite. Anmeldung, Kontaktformular 
 4. Danach erscheint **Studio Desk** nur für dieses Admin-Konto. Besucher erhalten automatisch die Rolle `member`.
 
 ## 3. Discord
-Trage deinen öffentlichen Einladungslink in `discordUrl` in `supabase-config.js` ein. Solange dort nichts eingetragen ist, zeigt die Website bewusst keinen erfundenen Discord-Link.
+Als Discord-Kontakt wird der Nutzername **emilio100267** angezeigt. Ein direkt anklickbarer Discord-Profillink benötigt zusätzlich die Discord-Nutzer-ID oder einen Einladungslink; beides wird nicht geraten.
 
 ## Enthaltene Funktionen
 - Besucher-Registrierung und E-Mail/Passwort-Anmeldung
