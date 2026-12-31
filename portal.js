@@ -11,10 +11,12 @@ function setMode(signup){signupMode=signup;$("#auth-confirm-wrap").hidden=!signu
 $("#auth-switch")?.addEventListener("click",()=>setMode(!signupMode));
 function addNav(){const nav=$("#navlinks");if(nav&&!nav.querySelector('[href="#dashboard"]')){const a=document.createElement("a");a.href="#dashboard";a.textContent="Studio Desk";a.id="studio-desk-link";a.hidden=true;nav.append(a)}}
 function insertGallery(pageId,title,items,note){const page=$("#"+pageId);if(!page||page.querySelector(".media-gallery"))return;const section=document.createElement("section");section.className="wrap media-gallery";section.innerHTML='<div class="media-gallery-head"><div><div class="eyebrow">Visual references / Repository assets</div><h3>'+esc(title)+'</h3></div><span class="micro">ORIGINAL PROJECT PREVIEWS</span></div>';if(items.length){const grid=document.createElement("div");grid.className="media-gallery-grid";items.forEach(item=>{const fig=document.createElement("figure");fig.innerHTML='<img loading="lazy" src="'+esc(item.src)+'" alt="'+esc(item.alt)+'"><figcaption>'+esc(item.caption)+'</figcaption>';grid.append(fig)});section.append(grid)}if(note){const p=document.createElement("p");p.className="media-note";p.textContent=note;section.append(p)}page.querySelector(".detail-hero")?.after(section)}
-insertGallery("page-cc2","Karten- und Umgebungsansichten",[
-{src:"assets/cc2/cc2-treppe-galerie.png",alt:"Counter Cube 2 map preview showing a stairway and gallery",caption:"P21 · Treppe & Galerie · Entwicklungsansicht"},
-{src:"assets/cc2/cc2-torhaus-ost.png",alt:"Counter Cube 2 map preview showing the east gate",caption:"P21 · Torhaus Ost · Entwicklungsansicht"},
-{src:"assets/cc2/cc2-spawn.png",alt:"Counter Cube 2 map preview showing a spawn area",caption:"P21 · Spawn-Bereich · Entwicklungsansicht"}
+insertGallery("page-cc2","Counter Cube 2 · echte Einblicke aus der Entwicklung",[
+{src:"https://raw.githubusercontent.com/emilwernerpfeifer-cmd/Claude-App/main/team/berichte/P59-bilder/start-gruppe-3.png",alt:"Counter Cube 2 Hauptmenü mit drei Spielfiguren und Spielmodus-Auswahl",caption:"01 / STUDIO LOBBY · Hauptmenü und Squad-Ansicht"},
+{src:"https://raw.githubusercontent.com/emilwernerpfeifer-cmd/Claude-App/main/team/berichte/P58-bilder/stellung.png",alt:"Echte Counter Cube 2 Gameplay-Aufnahme mit Minimap, Teamstatus und HUD",caption:"02 / LIVE MATCH · Gameplay und HUD"},
+{src:"https://raw.githubusercontent.com/emilwernerpfeifer-cmd/Claude-App/main/team/berichte/P56-bilder/gungame-01-ueberblick.png",alt:"Counter Cube 2 GunGame-Karte aus der Vogelperspektive",caption:"03 / MAP DESIGN · GunGame-Areal"},
+{src:"https://raw.githubusercontent.com/emilwernerpfeifer-cmd/Claude-App/main/team/berichte/P65-bilder/p65_duell_CT.png",alt:"Counter Cube 2 Kaufmenü mit Waffenübersicht und Ausrüstung",caption:"04 / MATCH SYSTEMS · Kaufmenü und Ausrüstung"},
+{src:"https://raw.githubusercontent.com/emilwernerpfeifer-cmd/Claude-App/main/team/berichte/P83-bilder/pc.png",alt:"Counter Cube 2 Shop und Battle-Pass-Oberfläche",caption:"05 / GAME ECONOMY · Shop und Battle Pass"}
 ]);
 insertGallery("page-dh","Echte Asset-Vorschau",[
 {src:"https://raw.githubusercontent.com/emilwernerpfeifer-cmd/DeadHorizon/main/assets/vorschau/supply_crate.png",alt:"Dead Horizon supply crate model render",caption:"Supply Crate · Originaler Modell-Render"},
