@@ -11,9 +11,10 @@ function setMode(signup){signupMode=signup;$("#auth-confirm-wrap").hidden=!signu
 $("#auth-switch")?.addEventListener("click",()=>setMode(!signupMode));
 function addNav(){const nav=$("#navlinks");if(nav&&!nav.querySelector('[href="#dashboard"]')){const a=document.createElement("a");a.href="#dashboard";a.textContent="Studio Desk";a.id="studio-desk-link";a.hidden=true;nav.append(a)}}
 function insertGallery(pageId,title,items,note){const page=$("#"+pageId);if(!page||page.querySelector(".media-gallery"))return;const section=document.createElement("section");section.className="wrap media-gallery";section.innerHTML='<div class="media-gallery-head"><div><div class="eyebrow">Visual references / Repository assets</div><h3>'+esc(title)+'</h3></div><span class="micro">ORIGINAL PROJECT PREVIEWS</span></div>';if(items.length){const grid=document.createElement("div");grid.className="media-gallery-grid";items.forEach(item=>{const fig=document.createElement("figure");fig.innerHTML='<img loading="lazy" src="'+esc(item.src)+'" alt="'+esc(item.alt)+'"><figcaption>'+esc(item.caption)+'</figcaption>';grid.append(fig)});section.append(grid)}if(note){const p=document.createElement("p");p.className="media-note";p.textContent=note;section.append(p)}page.querySelector(".detail-hero")?.after(section)}
-insertGallery("page-cc2","Counter Cube 2 · Waffenansichten aus dem Projekt",[
-{src:"assets/cc2/weapon-akm.png",alt:"AKM-Waffenpreview aus Counter Cube 2",caption:"01 / AKM · Waffenpreview"},
-{src:"assets/cc2/weapon-m4a1.png",alt:"M4A1-Waffenpreview aus Counter Cube 2",caption:"02 / M4A1 · Waffenpreview"}
+insertGallery("page-cc2","Counter Cube 2 · Originale Ingame-Einblicke",[
+{src:"assets/cc2/cc2-spawn.png",alt:"Originale Spawn-Area aus Counter Cube 2",caption:"01 / SPAWN AREA · INGAME"},
+{src:"assets/cc2/cc2-torhaus-ost.png",alt:"Östliches Torhaus aus der Counter Cube 2 Map",caption:"02 / TORHAUS OST · MAP DETAIL"},
+{src:"assets/cc2/cc2-treppe-galerie.png",alt:"Treppen- und Galeriebereich aus Counter Cube 2",caption:"03 / TREPPE & GALERIE · MAP DETAIL"}
 ]);
 insertGallery("page-dh","Echte Asset-Vorschau",[
 {src:"assets/dead-horizon/dh-supply-crate.png",alt:"Dead Horizon supply crate model render",caption:"Supply Crate · Originaler Modell-Render"}
