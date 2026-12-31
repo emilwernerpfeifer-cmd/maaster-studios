@@ -11,10 +11,16 @@ function setMode(signup){signupMode=signup;$("#auth-confirm-wrap").hidden=!signu
 $("#auth-switch")?.addEventListener("click",()=>setMode(!signupMode));
 function addNav(){const nav=$("#navlinks");if(nav&&!nav.querySelector('[href="#dashboard"]')){const a=document.createElement("a");a.href="#dashboard";a.textContent="Studio Desk";a.id="studio-desk-link";a.hidden=true;nav.append(a)}}
 function insertGallery(pageId,title,items,note){const page=$("#"+pageId);if(!page||page.querySelector(".media-gallery"))return;const section=document.createElement("section");section.className="wrap media-gallery";section.innerHTML='<div class="media-gallery-head"><div><div class="eyebrow">Visual references / Repository assets</div><h3>'+esc(title)+'</h3></div><span class="micro">ORIGINAL PROJECT PREVIEWS</span></div>';if(items.length){const grid=document.createElement("div");grid.className="media-gallery-grid";items.forEach(item=>{const fig=document.createElement("figure");fig.innerHTML='<img loading="lazy" src="'+esc(item.src)+'" alt="'+esc(item.alt)+'"><figcaption>'+esc(item.caption)+'</figcaption>';grid.append(fig)});section.append(grid)}if(note){const p=document.createElement("p");p.className="media-note";p.textContent=note;section.append(p)}page.querySelector(".detail-hero")?.after(section)}
-insertGallery("page-cc2","Counter Cube 2 · Originale Ingame-Einblicke",[
-{src:"assets/cc2/cc2-spawn.png",alt:"Originale Spawn-Area aus Counter Cube 2",caption:"01 / SPAWN AREA · INGAME"},
-{src:"assets/cc2/cc2-torhaus-ost.png",alt:"Östliches Torhaus aus der Counter Cube 2 Map",caption:"02 / TORHAUS OST · MAP DETAIL"},
-{src:"assets/cc2/cc2-treppe-galerie.png",alt:"Treppen- und Galeriebereich aus Counter Cube 2",caption:"03 / TREPPE & GALERIE · MAP DETAIL"}
+insertGallery("page-cc2","01 / STUDIO LOBBY · Hauptmenü & Squad",[
+{src:"assets/cc2/lobby-main.png",alt:"Counter Cube 2 Studio Lobby – Hauptmenü mit Spielercharakter",caption:"01 / HAUPTMENÜ · SOLO-ANSICHT"},
+{src:"assets/cc2/lobby-squad-3.png",alt:"Counter Cube 2 Studio Lobby – Squad mit drei Spielern",caption:"02 / SQUAD-ANSICHT · 3 SPIELER"},
+{src:"assets/cc2/lobby-squad-5.png",alt:"Counter Cube 2 Studio Lobby – vollständiges Squad mit fünf Spielern",caption:"03 / FULL SQUAD · 5 SPIELER"},
+{src:"assets/cc2/lobby-mobile.png",alt:"Counter Cube 2 Studio Lobby – mobile Ansicht",caption:"04 / MOBILE LAYOUT · RESPONSIVE"}
+]);
+insertGallery("page-cc2","02 / MAPS & ENVIRONMENTS · Originale Ingame-Bilder",[
+{src:"assets/cc2/cc2-spawn.png",alt:"Originale Spawn-Area aus Counter Cube 2",caption:"01 / SPAWN AREA"},
+{src:"assets/cc2/cc2-torhaus-ost.png",alt:"Östliches Torhaus aus der Counter Cube 2 Map",caption:"02 / TORHAUS OST"},
+{src:"assets/cc2/cc2-treppe-galerie.png",alt:"Treppen- und Galeriebereich aus Counter Cube 2",caption:"03 / TREPPE & GALERIE"}
 ]);
 insertGallery("page-dh","Echte Asset-Vorschau",[
 {src:"assets/dead-horizon/dh-supply-crate.png",alt:"Dead Horizon supply crate model render",caption:"Supply Crate · Originaler Modell-Render"}
